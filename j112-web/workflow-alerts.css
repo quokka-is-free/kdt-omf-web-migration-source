@@ -1,0 +1,19 @@
+.workflow-alerts { position:relative; flex:none; margin-inline-start:auto; }
+.home-app .workflow-alerts:not([hidden]) + #home-close-app { margin-left:0; }
+.workflow-alerts > button { display:flex; gap:5px; align-items:center; min-height:26px; padding:2px 7px; }
+.workflow-alerts svg { width:15px; height:15px; }
+.workflow-alerts [data-alert-count] { min-width:17px; padding:1px 4px; border-radius:10px; color:#fff; background:#9b3017; text-align:center; }
+.workflow-alerts [data-alert-panel], .workflow-alerts [data-alert-toast] {
+  position:fixed; z-index:30; top:38px; right:8px; width:min(360px,calc(100vw - 16px)); box-sizing:border-box;
+  color:#303030; background:#fff; border:1px solid #8e8e8e; border-radius:4px;
+  box-shadow:0 3px 12px #0003; white-space:normal;
+}
+.workflow-alerts h2 { margin:0; padding:10px 12px; font-size:14px; border-bottom:1px solid #ddd; }
+.workflow-alerts ul { margin:0; padding:0; list-style:none; max-height:min(300px,60vh); overflow-y:auto; }
+.workflow-alerts li button { width:100%; padding:9px 12px; background:#fff; color:#303030; border:0; text-align:left; }
+.workflow-alerts li button[data-unread=true] { font-weight:700; background:#fef4eb; }
+.workflow-alerts li button:hover, .workflow-alerts li button:focus-visible { background:#e9f2fa; }
+.workflow-alerts [data-alert-status]:not(:empty) { margin:0; padding:10px 12px; }
+.workflow-alerts [data-alert-toast] { padding:10px 12px; }
+.workflow-alerts [data-alert-toast] p { margin:0 0 7px; }
+.workflow-alerts [data-alert-toast] button + button { margin-inline-start:5px; }
